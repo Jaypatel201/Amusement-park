@@ -1,0 +1,131 @@
+﻿
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+    <title></title>
+</head>
+<body>
+    <div bgcolor="#FFFFFF" marginwidth="0" marginheight="0">
+        <table width="900" border="5" align="center" cellpadding="0" cellspacing="0" style="border-color: #d03438; padding: 10px">
+            <tr>
+                <td>
+                    <table width="900" style="padding: 5px">
+                        <tbody>
+                             <tr>
+                                <td colspan="2">
+                                    <img src="http://aatapiwonderland.com/img/logo1-304vqrnv7ccxz47xp4tw5m.png" alt="" title="" style="max-width: 100%;" />
+                                </td>
+                            
+                                <td  style="text-align: right;">
+                                    <h4 style="float: right; text-align: right;">Date:&nbsp;##Date##</h4>
+                                </td>
+                            </tr>
+                             <tr>
+                                <td colspan="3">
+                                    <hr style="border-color: #d03438;" />
+                                </td>
+                            </tr>
+                            <tr>
+                                <td colspan="3">
+                                    <h3 style="margin:0px">Hello Mr./Mrs. : ##Name##, Thanks for your Booking from our website, Please check Booking Confirmation Below for your Request.
+                                    </h3>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td colspan="3">
+                                    <hr style="border-color: #d03438;" />
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>
+                                    <table width="900px" style="    border: 1px solid;">
+                                        <thead>
+                                            <tr>
+                                                <th align="center" width="200px" style="background-color: #26b4d7;color:white">Package </th>
+                                                <th align="center" width="200px" style="background-color: #26b4d7;color:white">Price</th>
+                                                <th align="center" width="200px" style="background-color: #26b4d7;color:white">No of Adults</th>
+                                                <th align="center" width="100px" style="background-color: #26b4d7;color:white">No of Kids</th>
+                                                <th align="center" width="100px" style="background-color: #26b4d7;color:white">Sub Total</th>
+
+                                            </tr>
+                                        </thead>
+                                        <tbody>
+                                            <asp:Repeater ID="rptrMailCart" runat="server">
+                                                <ItemTemplate>
+
+
+                                                    <tr>
+                                                        <td align="center" width="200px">
+                                                          
+                                                            <a href="#" id="AnchorPackageTitle" runat="server" ClientIDMode="Static"><%#Eval("Name")%> </a>
+
+                                                        </td>
+                                                        <td align="center" width="200px">
+                                                            <span id="SpanPricePerUser" runat="server" ClientIDMode="Static" class="amount"><%#"Adults : "+Eval("PricePerAdult")+ " ₹"%></span><br />
+                                                            <span id="Span1" runat="server" ClientIDMode="Static" class="amount"><%#"Kids : "+Eval("PricePerChild")+ " ₹"%></span>
+
+                                                        </td>
+                                                        <td align="center" width="200px">
+                                                            <div class="quantity">
+
+                                                                <span id="txtNoOfGuest" runat="server" ClientIDMode="Static" class="amount"><%#Eval("NoOfAdult")%></span>
+                                                            </div>
+                                                        </td>
+                                                        <td align="center" width="150px">
+                                                            <div class="quantity">
+
+                                                                <span id="Span2" runat="server" ClientIDMode="Static" class="amount"><%#Eval("NoOfChild")%></span>
+                                                            </div>
+                                                        </td>
+                                                        <td align="center" width="150px">
+                                                            <span id="SpanSubTotalAmount" ClientIDMode="Static" runat="server" class="amount"><%#Eval("SubTotal")+ " ₹"%></span>
+                                                        </td>
+
+                                                    </tr>
+                                                </ItemTemplate>
+                                            </asp:Repeater>
+                                        </tbody>
+                                    </table>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td colspan="3">
+                                    <hr style="border-color:#d03438;" />
+                                    <h3 style="color: #1c3b8d;text-align:center">
+                                        <b style="color: #d03438; font-family: 'Open Sans', Tahoma, Geneva, Verdana, sans-serif; border-left: hidden;">
+                                            <b style="color: #1c4181;">AATAPI </b>WONDERLAND
+                                        </b>
+                                    </h3>
+                                    <table style="width: 100%;">
+                                        <tr style="font-size: 12px;    font-size: 15px;">
+                                            <td style="width: 33%; font-weight: bold; text-align: left;">Phone :<span> +91-6359603989 </span>
+                                            </td>
+                                            <td style="width: 33%; font-weight: bold; text-align: center;">Email :
+                                                <span>
+                                                    <a href="mailto:enquiry@aatapiwonderland.com">enquiry@aatapiwonderland.com</a>
+                                                </span>
+                                            </td>
+                                            <td style="width: 33%; font-weight: bold; text-align: right;">website :
+                                                <span>
+                                                    <a href="http://aatapiwonderland.com" target="_blank">www.aatapiwonderland.com</a>
+                                                </span>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <td colspan="3" style="text-align: center;">
+                                                <span style="font-size: 11px; color: #545353;">
+                                                    <b>Please do not reply to this email address as this is an automated email.</b>
+                                                </span>
+                                            </td>
+                                        </tr>
+                                    </table>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </td>
+            </tr>
+        </table>
+    </div>
+</body>
+</html>

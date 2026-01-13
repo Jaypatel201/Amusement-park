@@ -1,0 +1,137 @@
+@font-face {
+    font-family: "flaticon";
+    src: url("flaticonfa95.ttf?8b88e49e24c33e3d0ff10f1375a5814f") format("truetype"),
+url("flaticonfa95.woff?8b88e49e24c33e3d0ff10f1375a5814f") format("woff"),
+url("flaticonfa95.woff2?8b88e49e24c33e3d0ff10f1375a5814f") format("woff2"),
+url("flaticonfa95.eot?8b88e49e24c33e3d0ff10f1375a5814f#iefix") format("embedded-opentype"),
+url("flaticonfa95.svg?8b88e49e24c33e3d0ff10f1375a5814f#flaticon") format("svg");
+}
+
+i[class^="flaticon-"]:before, i[class*=" flaticon-"]:before {
+    font-family: flaticon !important;
+    font-style: normal;
+    font-weight: normal !important;
+    font-variant: normal;
+    text-transform: none;
+    line-height: 1;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+.flaticon-bikini:before {
+    content: "\f101";
+}
+.flaticon-sun:before {
+    content: "\f102";
+}
+.flaticon-sail-boat-pool:before {
+    content: "\f103";
+}
+.flaticon-ice-cream-1:before {
+    content: "\f104";
+}
+.flaticon-shirt:before {
+    content: "\f105";
+}
+.flaticon-starfish:before {
+    content: "\f106";
+}
+.flaticon-sunglasses:before {
+    content: "\f107";
+}
+.flaticon-lemonade:before {
+    content: "\f108";
+}
+.flaticon-volleyball:before {
+    content: "\f109";
+}
+.flaticon-pamela-hat:before {
+    content: "\f10a";
+}
+.flaticon-pineapple:before {
+    content: "\f10b";
+}
+.flaticon-slippers:before {
+    content: "\f10c";
+}
+.flaticon-palm-tree:before {
+    content: "\f10d";
+}
+.flaticon-air-conditioner:before {
+    content: "\f10e";
+}
+.flaticon-towel:before {
+    content: "\f10f";
+}
+.flaticon-cola:before {
+    content: "\f110";
+}
+.flaticon-monstera:before {
+    content: "\f111";
+}
+.flaticon-shorts:before {
+    content: "\f112";
+}
+.flaticon-flower-necklace:before {
+    content: "\f113";
+}
+.flaticon-fins:before {
+    content: "\f114";
+}
+.flaticon-longboard:before {
+    content: "\f115";
+}
+.flaticon-swimsuit:before {
+    content: "\f116";
+}
+.flaticon-watermelon:before {
+    content: "\f117";
+}
+.flaticon-hammock:before {
+    content: "\f118";
+}
+.flaticon-coconut:before {
+    content: "\f119";
+}
+.flaticon-sail-boat:before {
+    content: "\f11a";
+}
+.flaticon-lifebuoy:before {
+    content: "\f11b";
+}
+.flaticon-shell:before {
+    content: "\f11c";
+}
+.flaticon-scuba:before {
+    content: "\f11d";
+}
+.flaticon-oars:before {
+    content: "\f11e";
+}
+.flaticon-canoe:before {
+    content: "\f11f";
+}
+.flaticon-bucket:before {
+    content: "\f120";
+}
+.flaticon-fishing-rod:before {
+    content: "\f121";
+}
+.flaticon-camper:before {
+    content: "\f122";
+}
+.flaticon-cocktail:before {
+    content: "\f123";
+}
+.flaticon-flamingo:before {
+    content: "\f124";
+}
+.flaticon-phone-call:before {
+    content: "\f125";
+}
+.flaticon-mail:before {
+    content: "\f126";
+}
+.flaticon-location:before {
+    content: "\f127";
+}
